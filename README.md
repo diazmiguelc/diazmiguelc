@@ -28,7 +28,7 @@ Currently learning: **AI Agents** (Kaggle × Google · June 2026) · **KNX smart
 
 | Repo | What it is |
 |------|------------|
-| [e88-drone-reverse-engineering](https://github.com/diazmiguelc/e88-drone-reverse-engineering) | Full WiFi protocol RE of a brushless FPV drone — UDP control, RTSP stream, APK decompile, Python controller |
+| [e88-drone-reverse-engineering](https://github.com/diazmiguelc/e88-drone-reverse-engineering) | Full WiFi protocol RE of a brushed FPV drone — UDP control, RTSP stream, APK decompile, Python controller |
 | [android-car-screen-hack](https://github.com/diazmiguelc/android-car-screen-hack) | Debloated a Chinese Android 13 car stereo via wireless ADB — Google-free, OBD2-ready |
 
 *More coming: Home Assistant setup · Agentic OS · Trading bot · KNX simulation*
